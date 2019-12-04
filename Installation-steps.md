@@ -5,8 +5,13 @@
 2. Install Docker: https://docs.docker.com/v17.09/engine/installation/linux/docker-ce/centos/#install-docker-ce
 3. Install Kubernetes and it's components: https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/
 4. Create 3 node Kubernetes Cluster: https://docs.projectcalico.org/v3.9/getting-started/kubernetes
+5. Install KubeVirt on the Kubernetes Cluster: https://kubevirt.io/user-guide/docs/latest/administration/intro.html
 
-**Note:** 
+**Note:** Name the instances as below for the Persistent Volumes to be assigned according to YAML configuration in the project:
+- kubernetes-master 
+- kubernetes-node1
+- kubernetes-node2
+
 ### Demo steps for creating Lustre's MGS component on K8s
 #### Step 0. Configure 'kubectl' and 'K8s cluster'
 
