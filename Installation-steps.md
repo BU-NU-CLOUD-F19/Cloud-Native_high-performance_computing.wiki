@@ -1,3 +1,12 @@
+# Steps to install Lustre Filesystem on Kubernetes
+
+### Infrastructure setup:
+1. Tutorial for setting up CentOS instances on MOC: https://massopen.cloud/openstack-video-tutorial
+2. Install Docker: https://docs.docker.com/v17.09/engine/installation/linux/docker-ce/centos/#install-docker-ce
+3. Install Kubernetes and it's components: https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/
+4. Create 3 node Kubernetes Cluster: https://docs.projectcalico.org/v3.9/getting-started/kubernetes
+
+**Note:** 
 ### Demo steps for creating Lustre's MGS component on K8s
 #### Step 0. Configure 'kubectl' and 'K8s cluster'
 
