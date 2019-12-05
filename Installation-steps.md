@@ -41,7 +41,7 @@ kubectl get vmis
 ```
 ### Follow the above steps 1 - 5 using YAML configuration files for MDS, OSS
 
-### Final step is to create client
+### Final step is to create Lustre client
 ```
 kubectl create -f centos7-lustre-client.yaml
 ```
